@@ -1,4 +1,4 @@
-- Description du jeu qu'on va réaliser
+- Description du jeu à réaliser
 - Réalisation du diagramme UML
 - Implémentation de JFrame et JPanel avec les différentes images du jeux
 - Implémentation des différentes classes du modèle (Mario, Personnage, Objet,...)
@@ -7,4 +7,7 @@
 - Implémentation de la structure MVC
 - Amélioration de la vueGUI avec plusieurs menus, sons et autres détails
 - Implémentation d'un multijoueurs
-- Implémention d'une base de donnée
+- Implémentation d'une base de donnée
+- Optimisation le code
+- Régler tous les problèmes de bugs
+- Réalisation du rapport et mise au propre de gitHUb
