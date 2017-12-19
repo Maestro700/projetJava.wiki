@@ -8,6 +8,6 @@
 - Amélioration de la vueGUI avec plusieurs menus, sons et autres détails
 - Implémentation d'un multijoueurs
 - Implémentation d'une base de donnée
-- Optimisation le code
+- Optimiser le code
 - Régler tous les problèmes de bugs
 - Réalisation du rapport et mise au propre de gitHUb
