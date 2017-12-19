@@ -1,0 +1,10 @@
+- Description du jeu qu'on va réaliser
+- Réalisation du diagramme UML
+- Implémentation de JFrame et JPanel avec les différentes images du jeux
+- Implémentation des différentes classes du modèle (Mario, Personnage, Objet,...)
+- Réalisation du saut, collisions de Mario
+- Implémentation des différents ennemis et leur collisions
+- Implémentation de la structure MVC
+- Amélioration de la vueGUI avec plusieurs menus, sons et autres détails
+- Implémentation d'un multijoueurs
+- Implémention d'une base de donnée
