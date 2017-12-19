@@ -1,4 +1,4 @@
-Groupe :
+Groupe : 18
 Guillaume Wyart et David Jacobs  2TL2<br>
 Description :<br>
 Notre projet Java consiste à réaliser un programme qui aurait un même concept que le jeu très célèbre Mario.
