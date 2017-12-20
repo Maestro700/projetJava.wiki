@@ -6,8 +6,8 @@
 - Implémentation des différents ennemis et leurs collisions
 - Implémentation de la structure MVC
 - Amélioration de la vueGUI avec plusieurs menus, sons et autres détails
-- Implémentation d'un multijoueurs
+- Implémentation d'un multijoueur
 - Implémentation d'une base de donnée
 - Optimiser le code
 - Régler tous les problèmes de bugs
-- Réalisation du rapport et mise au propre de gitHUb
+- Réalisation du rapport et mise au propre de github
